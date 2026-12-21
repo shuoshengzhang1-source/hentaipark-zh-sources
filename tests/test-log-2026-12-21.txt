@@ -1,0 +1,61 @@
+######## cfzt
+manifest cfzt 1.0.0 冲锋小说网
+feed up items 10 hasNext false
+   19817 | 特种中介 | 神探肥膘 | 其他 |  | 
+feed new items 10 hasNext false
+   115442 | 恶毒女配，但读档失效了（校园NPH） | 咸鱼崽崽 | 原创 |  | 
+feed full items 10 hasNext false
+   97586 | 腹黑王妃戏邪王 | 楚墨辰云曦月 | 玄幻 |  | 
+feed category/3 p1 20 true 115175 | 好男孩 | Roxi | 都市 | 1个月前 | 棚里第一次看见那张脸，田珝正盯着监视器调
+feed category/3 p2 20 true 115074
+filterOptions 8 1:玄幻奇幻 2:武侠修真 3:都市言情 4:历史军事 5:游戏竞技 6:科幻灵异 7:其他类型 8:原创文学
+search 27 false
+   115267 | 为所欲为（H） | 无罪国度 |  |  | 叶桑第一次见识霍瑾廷的恶劣，就知道这人不
+  author= ["无罪国度"]
+detail 为所欲为（H） | author 无罪国度 | chapters 15 | cover https://cfzt.net/files/article/image/115/115267/115267s.jpg
+  desc 叶桑第一次见识霍瑾廷的恶劣，就知道这人不是良善之辈。他风流、霸道，做事全凭兴致，
+  chapters 805566:第1章：初遇（微H） , 805567:第2章：再遇（微H） , 805568:第3章：昨晚看得还爽么？（微H）
+  last 805580:第15章：迫不及待（H）
+textChapter 第1章：初遇（微H） paras 45
+  first "叶桑第一次遇见霍瑾廷的时候，她正在看人生中第一本小黄漫。"
+  last "那一次，是叶桑第一次遇到霍瑾廷，因为太紧张，她连霍瑾廷的样子都没记住，但她记住了，她倒贴42的烟钱，以及一只白皙的手，指"
+  joined chars 1843
+textChapter 15 第15章：迫不及待（H） paras 31 chars 1254
+  first "叶桑连霍瑾廷家这小院什么样都没看清楚，就被霍瑾廷带进了房间。"
+######## doudou
+manifest doudou 1.0.0
+feed top sections 9 都市小说:20 言情小说:20 玄幻小说:20 仙侠小说:20 历史小说:20 网游小说:20 科幻灵异:20 女生小说:20 其它小说:20
+   1170 | 70年代医生下海 | 虎宝宝儿 | 都市 | 成长在70年代的好医生，因为救治失误
+feed latest 18 258301 | 龙族催眠地狱·赫尔佐格的逆袭 | 永恒 | 其它 | 芝加哥的郊外中，富丽堂皇的卡塞尔学院
+feed full 18 258300 | 变成双性后，当然要让室友爽一爽啊 | 张嘴吃肉 | 都市 | 凌绍光迷迷糊糊的刚睁开眼睛，就感觉胸
+filterOptions 10 :全部 dushi:都市小说 yanqing:言情小说 xuanhuan:玄幻小说 xianxia:仙侠小说 lishi:历史小说 wangyou:网游小说 kehuan:科幻灵异 nvsheng:女生小说 qita:其它小说
+feed category dushi 18 258300 | 变成双性后，当然要让室友爽一爽啊 | 张嘴吃肉 | 都市 | 凌绍光迷迷糊糊的刚睁开眼睛，就感觉胸
+search 2 4489 | 浮秽异闻（肉，简体） | 九玖 | 言情 | 浮秽异闻会是一篇披着玄幻外衣，主言情 || 1907 | 浮秽异闻（肉，繁体） | 九玖 | 言情 | 浮秽异闻会是一篇披着玄幻外衣，主言情
+detail 浮秽异闻（肉，繁体） | 九玖 | 言情小说 | chapters 52
+  desc 《浮秽异闻（肉，繁体）》浮秽异闻会是一篇披着玄幻外衣，主言情和吃肉的文。该文会有个好结局。大家放心跳
+  tags []
+  cover https://www.1314match.net/images/1069/6b69d71dfee42bd2823622df6b1c1a81.jpg
+  ch 183217:第壹章回道士下山（背景介绍） , 183221:第二章回海棠初现 ... { id: '183463', title: '第五十四章回' }
+textChapter 第壹章回道士下山（背景介绍） paras 9 chars 1103
+  first "宁乔学成下山之际，恰逢乱世。他师父与他说，若是行走艰难，可去寻两位师兄。师父乃是壹个老道，不甚管他，"
+  last "宁乔亦笑道：“师父所言极是。”"
+textChapter 54 (2 pages) 第五十四章回 paras 53 chars 2227
+  first "两人来到竹屋之时，刚巧看到壹只纸鸢挂在了院子门口。"
+  last "阿满却是壹乐，两人赤诚相待几回，没想到宁乔依旧是这般害羞的郎君。"
+detail 258301 龙族催眠地狱·赫尔佐格的逆袭 chapters 8
+textChapter 258301#1 序章 paras 114 chars 6737 "芝加哥的郊外中，富丽堂皇的卡塞尔学院就坐落其中，拥有龙血的学生在这里学习如何杀死"
+######## dejian
+manifest dejian 1.0.0
+feed top sections 9 1.总排行榜:9 2.月排行榜:9 3.总推荐榜:9
+   4937 | 没钱修什么仙？ | 熊狼狗 |  |  | 没钱修什么仙？
+feed latest 18 95695 | 网红拯救世界夸克网盘 | thaty | 其他 | 12-21
+feed category 3 30 true 93328 | 她闪婚了千亿首富 | 海彤战胤 | 都市小说 | 12-12
+search 2 69443 | 渴他（剧情向1v1） | 许酥酥 | 都市小说 | 07-28 || 69293 | 渴他 | 许酥酥 | 都市小说 | 09-20
+detail 渴他 | 许酥酥 | 都市小说 | chapters 122 | cover https://www.dexiaoshuo.com/img/69293.jpg
+  desc "" uploaded 2026-09-20 12:14:37
+  first { id: '23219927', title: '进度是不是太快了' } last { id: '25422237', title: '一周五次我同意了' }
+textChapter 进度是不是太快了 paras 168 chars 4144
+  first "京夜。"
+  last "齐羡知皮笑肉不笑，“你这样只会让我觉得你很廉价。”"
+textChapter last 一周五次我同意了 paras 97 chars 2045
+  first "灯光再度亮起时。"

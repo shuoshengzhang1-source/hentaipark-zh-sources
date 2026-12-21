@@ -1,0 +1,42 @@
+{
+  "name": "HentaiPark 中文小说站点扩展（第三方）",
+  "apiVersion": 2,
+  "sources": [
+    {
+      "key": "cfzt",
+      "name": "冲锋小说网",
+      "version": "1.0.0",
+      "description": "中文成人网络小说，支持分类浏览、站内搜索与正文阅读",
+      "type": "novel",
+      "category": "novel",
+      "minAppVersion": "0.9.2",
+      "file": "sources/cfzt.js",
+      "sha256": "f2beb2f4fe29cec992abfb150c3cbca49a39f361cf999c7059f0746d1b03428f",
+      "apiVersion": 2
+    },
+    {
+      "key": "doudou",
+      "name": "豆豆小说网",
+      "version": "1.0.0",
+      "description": "中文成人网络小说，支持分类、榜单、站内搜索与正文阅读",
+      "type": "novel",
+      "category": "novel",
+      "minAppVersion": "0.9.2",
+      "file": "sources/doudou.js",
+      "sha256": "4e3ed6e2962b4be4d920bb62a78db194885a0b6f33fe02b233d392f3084f9cce",
+      "apiVersion": 2
+    },
+    {
+      "key": "dejian",
+      "name": "得间小说网",
+      "version": "1.0.0",
+      "description": "中文网络小说（含成人向作品），支持榜单、分类、站内搜索与正文阅读",
+      "type": "novel",
+      "category": "novel",
+      "minAppVersion": "0.9.2",
+      "file": "sources/dejian.js",
+      "sha256": "dad6d5ba6babf2faf7578d2c203cfb1d0c94dc55e7b91be60855948b46fda6cc",
+      "apiVersion": 2
+    }
+  ]
+}
