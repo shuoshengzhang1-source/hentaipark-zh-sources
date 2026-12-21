@@ -1,119 +1,154 @@
 # HentaiPark 中文小说站点扩展（第三方仓库）
 
-为 HentaiPark 应用（`apiVersion: 2`）编写的三个中文小说站点插件，均为独立脚本、可搜索、可看目录、可读正文。所有接口均按站点真实页面与脚本行为实现，没有猜测接口、没有绕过登录/付费墙/验证码。
+为 HentaiPark（`apiVersion: 2`）维护的中文小说站点仓库。当前包含 9 个插件：3 个已发布插件 + 6 个第三阶段新增插件。所有插件都按站点当前真实页面实现，不绕过登录、验证码或付费墙。
 
-| key | 站点 | 语言 | 亮点 | 正文来源 |
-| --- | --- | --- | --- | --- |
-| `cfzt` | 冲锋小说网 `cfzt.net` | zh | 榜单＋分类＋搜索 | AES-128-CBC 密文，密钥/IV 在章节页 `data-*` 属性 |
-| `doudou` | 豆豆小说网 `1314match.net` | zh | 9 类榜单＋分类＋搜索 | AES-128-CBC 密文（ZeroPadding），`x(密文, 密钥, IV)` |
-| `dejian` | 得间小说网 `dexiaoshuo.com` | zh | 9 类榜单＋最近更新＋分类＋搜索 | `qsbs.bb('base64')` 分块解码后按 `<br>` 切段 |
+> **内容与来源说明**
+>
+> - 仓库面向成年用户，包含成人向小说站点。
+> - 部分域名是第三方免费站、转载站或索引站，**不代表官方站**；名称和索引描述中已明确标注。域名可能变化，发现失效请提 Issue。
+> - 本站仓库只保存解析脚本，不保存、不托管任何小说正文。
+> - 对需要登录、付费或验证码的章节，插件会报错，不会绕过访问控制。
 
-三个站点的章节正文都不是直接明文：其中两个是浏览器端 AES-CBC 解密，运行时的 `Park.crypto` 没有 CBC 接口，因此脚本内联了一份最小 AES 实现（含 S-box 生成、密钥扩展、CBC 与填充处理），不依赖任何外部库。
+## 当前站点
+
+| key | 名称 | 级别 | 站点性质 | 域名 | 能力 |
+| --- | --- | --- | --- | --- | --- |
+| `cfzt` | 冲锋小说网 | S | 第三方免费站 | `cfzt.net` | 榜单、分类、搜索、详情、目录、正文（AES-CBC） |
+| `doudou` | 豆豆小说网 | S | 第三方免费站 | `1314match.net` | 榜单、分类、搜索、详情、跨页目录、正文（AES-CBC） |
+| `dejian` | 得间小说网 | A | 第三方免费站（含成人向作品） | `dexiaoshuo.com` | 榜单、分类、搜索、详情、跨段目录、正文 |
+| `abid` | ABid 官能文学 | S | 官方站 | `abid.bid` | 分类、搜索、详情、目录、正文 |
+| `haitangwx` | 海棠搜书 | S | **第三方索引站（非海棠文学城官方）** | `m.haitangwx.com` | 榜单、完本、16 类、搜索、详情、跨页目录、正文 |
+| `yzw` | 御宅屋 | S | 第三方免费站 | `m.123yuzhaiwu.com` | 热榜、8 类、搜索、详情、目录、正文 |
+| `lulushu18` | 露露书 | S | 第三方免费站 | `m.lulushu18.com` | 书库、分类、搜索、详情、长目录、正文 |
+| `siyuetian` | 四月天小说网 | B | 官方站（综合原创） | `4yt.net` | 首页推荐、搜索、详情、目录、公开章节 |
+| `jjwxc` | 晋江文学城 | B | 官方站（综合原创） | `jjwxc.net` | 排行榜、搜索、详情、目录、公开章节 |
+
+关于 `abid.bid`、`4yt.net`、`jjwxc.net` 之外的站点：它们属于第三方免费/转载/索引站，本仓库只记录当前可访问的域名，不声称其为版权方的官方站。`haitangwx` 的页面标题和搜索功能都显示“海棠搜书”，它**不是** `haitbook.com` 的海棠文学城官网。
+
+## 安装
+
+仓库公网索引：
+
+```
+https://shuoshengzhang1-source.github.io/hentaipark-zh-sources/index.json
+```
+
+应用内步骤：
+
+1. 打开 HentaiPark：**我的 → 站点 → 添加站点 → 仓库**。
+2. 填入上面的 `index.json` 地址。
+3. 仓库列表应显示 9 个插件：冲锋小说网、豆豆小说网、得间小说网、ABid 官能文学、海棠搜书、御宅屋、露露书、四月天小说网、晋江文学城。
+4. 选择需要安装的插件。
+
+单脚本 URL 备用（手动 URL 安装，不自动更新）：
+
+```
+https://shuoshengzhang1-source.github.io/hentaipark-zh-sources/sources/cfzt.js
+https://shuoshengzhang1-source.github.io/hentaipark-zh-sources/sources/doudou.js
+https://shuoshengzhang1-source.github.io/hentaipark-zh-sources/sources/dejian.js
+https://shuoshengzhang1-source.github.io/hentaipark-zh-sources/sources/abid.js
+https://shuoshengzhang1-source.github.io/hentaipark-zh-sources/sources/haitangwx.js
+https://shuoshengzhang1-source.github.io/hentaipark-zh-sources/sources/yzw.js
+https://shuoshengzhang1-source.github.io/hentaipark-zh-sources/sources/lulushu18.js
+https://shuoshengzhang1-source.github.io/hentaipark-zh-sources/sources/siyuetian.js
+https://shuoshengzhang1-source.github.io/hentaipark-zh-sources/sources/jjwxc.js
+```
+
+GitHub 仓库：
+
+```
+https://github.com/shuoshengzhang1-source/hentaipark-zh-sources
+```
+
+## 编码与运行约束
+
+- 所有脚本都是独立单文件，运行环境只使用 `Park.*`、`Park.http`、`Park.html` 等官方宿主能力，不依赖 `require`、npm 包或额外文件。
+- `cfzt.js`、`doudou.js` 内联最小 AES-CBC 实现，因为运行时没有 CBC 接口。
+- `haitangwx.js`、`jjwxc.js` 的页面是 GBK/GB18030。HentaiPark 的文本响应默认按 UTF-8 处理，因此这两个脚本内联了一份 GBK 查找表，以 `responseType: 'base64'` 取原始字节后自行解码；不依赖外部文件。
+- 搜索、详情、目录、正文均走站点公开页面或公开接口；没有引入登录令牌、验证码绕过或付费墙绕过。
+- 晋江、四月天等 B 级综合平台只保证“公开允许访问”的章节可读。遇到付费/登录章节时脚本会返回错误，不会尝试绕过。
+
+## 各插件说明
+
+### `abid`（ABid 官能文学）
+
+- 站内搜索实际使用的是公开静态索引：`/data/search.json`。插件下载后按书名、作者、分类、标签和摘要做本地筛选。
+- 目录来自详情页的 `chapter-toc`，正文来自读页中的 `section#chapter-N`；整本书的章节都在同一个读页，脚本按章节 ID 提取。
+- 当前索引 92 条，其中 1 条 0 章占位记录被自动过滤，所以 `feed('all')` 为 91 条。
+- 不需要登录；不请求站外广告域名。
+
+### `haitangwx`（海棠搜书，第三方）
+
+- 页面标题为“海棠文学手机阅读/海棠搜书”，**不是海棠文学城官网**。
+- 支持排行榜、完本、16 个分类、站内搜索、详情、跨页目录和正文。
+- 目录每 40 章一页，脚本会读取 `_2`、`_3` 等后续目录页，直到目录中不再有下一页。
+- 搜索使用 GBK 编码的 POST 表单；结果很多时按 100 条/页返回，`hasNext` 指示是否还有下一页。
+- 搜索结果页可能返回上千条；插件只把当前页交给应用，避免一次向应用传入过万条记录。
+
+### `yzw`（御宅屋）
+
+- 支持今日热榜、8 个分类、搜索、详情、目录和正文。
+- 搜索服务端一次返回全部匹配项（例如“总裁”约 2246 条），脚本按 100 条/页切分并设置 `hasNext`。
+- 目录 `/novel/list/<id>/1.html` 一次返回全部章节。
+
+### `lulushu18`（露露书）
+
+- 支持书库、分类、搜索、详情、长目录和正文。
+- 书库每页 60 本，分类包括玄幻、修真、历史、游戏、都市、科幻、女频等。
+- 长书目录例如 187 章会按章节号升序排列，避免站点“最新章节”区块造成的倒序。
+- 书库/分类分页使用 `/shuku/page_N.html`、`/<分类>/page_N.html`。
+
+### `siyuetian`（四月天小说网）
+
+- 综合原创平台，不是成人专门站；按 B 级纳入。
+- 支持首页推荐、搜索、详情和公开章节。
+- 详情页已有完整章节列表（示例书 323 章），脚本按页面顺序读取。
+- 只读取无需登录/付费的公开章节；付费章节会由站点返回错误。
+
+### `jjwxc`（晋江文学城）
+
+- 综合原创平台，不是成人专门站；按 B 级纳入。
+- 页面为 GBK/GB18030，脚本内联 GBK 查找表。
+- 支持排行榜（`topten.php`）、搜索（分页）、详情、目录和公开章节。
+- 只读取公开章节。遇到 VIP/购买/登录提示时返回 `UNSUPPORTED`，不绕过。
+- 首页的推荐区块由页面脚本动态生成，没有稳定的静态列表，因此默认推荐取自可解析的排行榜页。
+
+### 原有三个插件
+
+`cfzt`、`doudou`、`dejian` 的详情、目录、分页和正文逻辑未在第三阶段修改，版本保持 `1.0.0`。它们的能力和限制见 [TEST_REPORT.md](TEST_REPORT.md)。
 
 ## 目录结构
 
 ```
-hentaipark-zh-novel-sources/
-├── index.json              # 仓库索引（apiVersion 2，含 sha256）
+hentaipark-zh-sources/
+├── index.json                  # 仓库索引（apiVersion 2，含 sha256）
 ├── sources/
-│   ├── cfzt.js             # 冲锋小说网
-│   ├── doudou.js           # 豆豆小说网
-│   └── dejian.js           # 得间小说网
-├── README.md               # 本文件
-├── TEST_REPORT.md          # 真实测试报告
+│   ├── cfzt.js
+│   ├── doudou.js
+│   ├── dejian.js
+│   ├── abid.js
+│   ├── haitangwx.js
+│   ├── yzw.js
+│   ├── lulushu18.js
+│   ├── siyuetian.js
+│   └── jjwxc.js
+├── README.md
+├── TEST_REPORT.md              # 原有三个插件的端到端测试报告
+├── TEST_REPORT_STAGE3.md       # 第三阶段 6 个新插件的端到端测试报告
+├── SCREENING_REPORT.md         # 第三阶段候选站点筛选、域名核实与排除记录
 └── tests/
-    └── test-log-2026-12-21.txt   # 测试原始输出
+    ├── test-log-2026-12-21.txt
+    ├── stage3-test-log-2026-12-21.txt
+    └── all-sources-load-2026-12-21.txt
 ```
 
-## 安装
+## 版本、哈希与换行符
 
-### 方式一：应用内添加仓库（推荐）
+- 修改脚本时，必须同时更新脚本内 `version` 和 `index.json` 对应条目的 `version`。
+- `index.json` 的 `sha256` 按**发布到仓库的 LF 换行字节**计算。仓库已通过 `.gitattributes` 统一为 LF；在 Windows 上工作区若被 Git 转成 CRLF，直接对工作区文件算哈希会得到错误值。应以 `git show HEAD:sources/<key>.js` 的字节或权威 LF 文件为准。
+- 推荐用仓库根目录的 Python 片段重算；在启用 `.gitattributes` 的干净克隆中，工作区文件即为 LF：
 
-1. 把整个目录上传到任意静态托管（GitHub Pages / jsDelivr / 你自己服务器均可），保证 `index.json` 与 `sources/*.js` 的相对路径不变。
-2. HentaiPark 应用里打开 **我的 → 站点 → 添加站点 → 仓库**，填入 `index.json` 的地址，例如  
-   `https://<你的域名>/hentaipark-zh-novel-sources/index.json`
-3. 仓库列表会显示 3 个插件，确认后安装。`index.json` 使用相对 `file` 字段，所以换域名不用改索引。
-
-### 方式二：单脚本 URL 安装
-
-不想建仓库时，直接把脚本直链粘到 **手动 URL 安装**：
-
-```
-https://<你的域名>/sources/cfzt.js
-https://<你的域名>/sources/doudou.js
-https://<你的域名>/sources/dejian.js
-```
-
-这种方式不会自动提示更新；改脚本后需要重新粘贴安装。
-
-### 方式三：离线文件
-
-`hentaipark-zh-novel-sources.zip` 解压后即是上面的目录，按方式一部署即可。
-
-### 用 GitHub Pages 托管（示例命令）
-
-```bash
-cd hentaipark-zh-novel-sources
-git init
-git add .
-git commit -m "add HentaiPark Chinese novel sources"
-git branch -M main
-git remote add origin https://github.com/<你的账号>/<仓库名>.git
-git push -u origin main
-# 仓库 Settings → Pages → Branch: main / root
-# 之后仓库地址为 https://<你的账号>.github.io/<仓库名>/index.json
-```
-
-> 仓库如果没有启用 Pages，也可以直接用 GitHub 的 raw 地址；但 raw 对 `index.json` 的 `Content-Type` 与缓存策略不如 Pages 稳定，建议 Pages。
-
-## 各插件能力
-
-### cfzt（冲锋小说网）
-
-- `feeds`：`up` 飙升榜（默认）、`new` 新书榜、`full` 完本精选、`category` 分类
-- `category` 选项：8 个分类（动态从 `/sort/` 读取），默认 `1` 玄幻奇幻，分页 20 条/页
-- 榜单取自首页三个 `data-panel` 面板，每榜 10 条，无翻页
-- 搜索：`POST /search/`（`searchkey` + `searchtype=all`），单页返回，最多约 100～200 条
-- 详情：`h1` 标题、`a[href^="/author/"]` 作者、`#appIntro` 简介、`.app-kw a` 标签、`img.pic` 封面
-- 章节：`ul#ul_all_chapters li a`，按“第N章”序号排序；章节内 `下一页` 逐页合并
-- 正文：`#booktxthtml` 的 `data-enc/data-key/data-iv`，AES-CBC + PKCS#7；无 `data-enc` 的分页按明文解析
-
-### doudou（豆豆小说网）
-
-- `feeds`：`top` 排行榜（默认）、`latest` 最新上架、`full` 全本推荐、`category` 分类
-- `top` 返回 9 个分区（都市/言情/玄幻/仙侠/历史/网游/科幻灵异/女生/其它），每区 20 条
-- 列表页 `/lei/<分类>/1/`、`/full/all/1/` 每页固定 18 条，站点本身没有第 2 页（实测 `/lei/all/2/` 为 404），因此 `hasNext` 恒为 false
-- 搜索：`POST /search`（`searchkey`）；搜索词少于 2 个字时站点只弹 `搜索词小于2个字`，插件改为抛出中文提示
-- 详情：`og:novel:book_name` / `author` / `category` / `og:image` / `og:novel:update_time`；目录 `/du_<id>/<n>/` 翻页抓全（每页 50 章），`下一页` 消失即停
-- 章节：`/txt/<id>/<cid>.html`，多页时为 `_2`、`_3`；页数从标题里的 `(第1/2页)` 解析
-- 正文：脚本里的 `$('#booktxthtml').html(x("密文","encryptedDatastr","IV"))`，密钥固定为 `encryptedDatastr`，IV 每次不同，ZeroPadding
-
-### dejian（得间小说网）
-
-- `feeds`：`top` 排行榜（默认）、`latest` 最近更新、`category` 分类（7 类，分页 30 条/页）
-- `top` 返回 9 个分区（总排行/月排行/总推荐/月推荐/收藏/本站推荐/字数/最近更新/最新小说），每区 9 条
-- 搜索：`POST /search.html`（`s`）
-- 详情：`og:novel:*`；站点自身没有书籍简介（页面只有“xxx是由作者：…所著”这类推广话术），`description` 返回空字符串而不是把广告当简介
-- 目录：详情页 `dl.panel-chapterlist dd a` 给前 100 章，`查看更多章节…` → `index_1.html` 给剩余章节；`index_2.html` 起站点会重复返回前 100 章，插件在“某页没有新章节”时停止，避免死循环（实测 69293 共 122 章）
-- 章节：`/book/<id>/<cid>.html`，后续页 `_1`、`_2`…，逐页 `下一页` 合并
-- 正文：页面内多个 `document.writeln(qsbs.bb('base64'))` 分块，按文档顺序解码后拼接，再按 `<br>` 切段
-
-## 已知限制（都是站点自身的行为，不是插件偷懒）
-
-- **搜索有冷却**：三个站点在 20～30 秒内重复搜索会拒绝（冲锋返回 `alert("搜索间隔: 30 秒")`，豆豆/得间返回提示页或 403）。插件会抛出 `BLOCKED`，提示“搜索过于频繁，请等待 N 秒后再试”，不会静默返回空列表。
-- **豆豆搜索至少 2 个字**，1 个字站点直接拒绝。
-- **豆豆列表无翻页**：站点每类只给 18 本，点击“更多”仍是同一页，所以只能靠榜单和搜索发现作品。
-- **封面**：冲锋封面正常（实测 `200 / image/jpeg / 22,403 bytes`）；豆豆封面正常（`6,334` 与 `1,437 bytes` 两张均能解码）；得间部分书封面是 0 字节的空文件（`/img/69293.jpg` 返回 200 但长度 0），应用会显示文字封面，插件不会因此丢弃作品。
-- **搜索无分类筛选**：三个站点的搜索都不接受分类条件，所以 `manifest` 里没有声明 `searchFilters`，避免出现点了筛选项却没效果的假功能。
-- **`daily` 榜单无翻页**：冲锋/豆豆/得间的榜单都是固定条目，`hasNext` 为 false 是站点真实行为。
-
-## 版本与更新
-
-- `version` 与 `index.json` 中的 `version` 必须一致，升级脚本时要同时提升两者。
-- 修改脚本后重新计算 sha256 并写入 `index.json`：
-
-```bash
-python3 - <<'PY'
+```python
 import hashlib, json
 from pathlib import Path
 root = Path('.')
@@ -121,11 +156,23 @@ index = json.loads((root / 'index.json').read_text(encoding='utf-8'))
 for s in index['sources']:
     s['sha256'] = hashlib.sha256((root / s['file']).read_bytes()).hexdigest()
 (root / 'index.json').write_text(json.dumps(index, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-PY
 ```
 
-- 仓库列表与详情页的名称支持 `i18n`；脚本已带 `zh-Hant` 与 `en` 的站点名/描述翻译，索引层也会自动提取（应用按当前界面语言回退）。
+- 发布后可用下面的方式复核（PowerShell 7）：
+
+```powershell
+$idx = Get-Content index.json -Raw -Encoding UTF8 | ConvertFrom-Json
+$idx.sources | ForEach-Object {
+  $h = (Get-FileHash -LiteralPath $_.file -Algorithm SHA256).Hash.ToLowerInvariant()
+  [pscustomobject]@{ key = $_.key; match = ($h -eq $_.sha256) }
+}
+```
 
 ## 测试
 
-完整记录见 [TEST_REPORT.md](TEST_REPORT.md)。测试使用仓库自带的 Node 运行器 `tools/source-runner/host.mjs`，通过 `loadSource()` 真实发起网络请求，不是模拟数据。
+- 原有三个插件：[TEST_REPORT.md](TEST_REPORT.md)
+- 第三阶段六个新插件：[TEST_REPORT_STAGE3.md](TEST_REPORT_STAGE3.md)
+- 筛选与域名核实：[SCREENING_REPORT.md](SCREENING_REPORT.md)
+- 9 个插件的 manifest 加载检查：[tests/all-sources-load-2026-12-21.txt](tests/all-sources-load-2026-12-21.txt)
+
+第三阶段新增插件均在官方 `tools/source-runner/host.mjs` 上真实发起网络请求复测，不使用模拟数据。测试覆盖 manifest、榜单/分类、搜索、详情、目录、正文和错误路径。

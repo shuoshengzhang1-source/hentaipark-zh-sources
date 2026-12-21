@@ -37,6 +37,78 @@
       "file": "sources/dejian.js",
       "sha256": "dad6d5ba6babf2faf7578d2c203cfb1d0c94dc55e7b91be60855948b46fda6cc",
       "apiVersion": 2
+    },
+    {
+      "key": "abid",
+      "name": "ABid 官能文学",
+      "version": "1.0.0",
+      "description": "简体中文成人情爱与官能小说，支持分类、搜索与正文阅读",
+      "type": "novel",
+      "category": "novel",
+      "minAppVersion": "0.9.2",
+      "file": "sources/abid.js",
+      "sha256": "d926b2f0b4dfe0b1bacc5dddab199e318738ef5e20a8bd86edf4bbd670cca9fd",
+      "apiVersion": 2
+    },
+    {
+      "key": "haitangwx",
+      "name": "海棠搜书",
+      "version": "1.0.0",
+      "description": "第三方海棠作品搜索站（非海棠文学城官方），支持分类、榜单、搜索与正文阅读",
+      "type": "novel",
+      "category": "novel",
+      "minAppVersion": "0.9.2",
+      "file": "sources/haitangwx.js",
+      "sha256": "41235c09a3d6bff98b08bb963f6855f79f47575bd0835e978e41eb6fc90f5066",
+      "apiVersion": 2
+    },
+    {
+      "key": "lulushu18",
+      "name": "露露书",
+      "version": "1.0.0",
+      "description": "中文成人网络小说书库，支持分类、搜索与长篇章节目录",
+      "type": "novel",
+      "category": "novel",
+      "minAppVersion": "0.9.2",
+      "file": "sources/lulushu18.js",
+      "sha256": "d84656fd7f824290fea37ff8a36d8a233ec9f4f413a84dae588461d0034281b9",
+      "apiVersion": 2
+    },
+    {
+      "key": "yzw",
+      "name": "御宅屋",
+      "version": "1.0.0",
+      "description": "中文成人网络小说，支持排行榜、分类、搜索与正文阅读",
+      "type": "novel",
+      "category": "novel",
+      "minAppVersion": "0.9.2",
+      "file": "sources/yzw.js",
+      "sha256": "07100275b3870b76dc94bbe83bf4397e170515899a2a154a78afdf52be94cef2",
+      "apiVersion": 2
+    },
+    {
+      "key": "siyuetian",
+      "name": "四月天小说网",
+      "version": "1.0.0",
+      "description": "综合中文原创小说平台，支持站内搜索与公开章节阅读",
+      "type": "novel",
+      "category": "novel",
+      "minAppVersion": "0.9.2",
+      "file": "sources/siyuetian.js",
+      "sha256": "a785b2f0d1d0047c18d59f737a10e16fe2f8d2b5c98fd352e20868fe7df71538",
+      "apiVersion": 2
+    },
+    {
+      "key": "jjwxc",
+      "name": "晋江文学城",
+      "version": "1.0.0",
+      "description": "综合中文原创小说平台，支持站内搜索与公开章节阅读",
+      "type": "novel",
+      "category": "novel",
+      "minAppVersion": "0.9.2",
+      "file": "sources/jjwxc.js",
+      "sha256": "597c731effd3e605bf887672a0b84a96f44052b065f338fff9bf26080478fc37",
+      "apiVersion": 2
     }
   ]
 }

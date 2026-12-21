@@ -1,0 +1,6 @@
+# Keep published files byte-for-byte stable so index.json sha256 stays valid.
+* text=auto eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf

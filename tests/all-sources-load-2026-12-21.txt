@@ -1,0 +1,14 @@
+HentaiPark 中文小说仓库 - 9 个站点 manifest 加载检查
+测试时间: 2026-12-21 (Asia/Shanghai)
+官方宿主提交: 25b6ab2; Node.js v24.14.1; tools/source-runner/host.mjs
+
+{"key":"cfzt","name":"冲锋小说网","version":"1.0.0","type":"novel","defaultFeed":"up","indexVersion":"1.0.0","matchesIndex":true}
+{"key":"doudou","name":"豆豆小说网","version":"1.0.0","type":"novel","defaultFeed":"top","indexVersion":"1.0.0","matchesIndex":true}
+{"key":"dejian","name":"得间小说网","version":"1.0.0","type":"novel","defaultFeed":"top","indexVersion":"1.0.0","matchesIndex":true}
+{"key":"abid","name":"ABid 官能文学","version":"1.0.0","type":"novel","defaultFeed":"all","indexVersion":"1.0.0","matchesIndex":true}
+{"key":"haitangwx","name":"海棠搜书","version":"1.0.0","type":"novel","defaultFeed":"top","indexVersion":"1.0.0","matchesIndex":true}
+{"key":"lulushu18","name":"露露书","version":"1.0.0","type":"novel","defaultFeed":"shuku","indexVersion":"1.0.0","matchesIndex":true}
+{"key":"yzw","name":"御宅屋","version":"1.0.0","type":"novel","defaultFeed":"top","indexVersion":"1.0.0","matchesIndex":true}
+{"key":"siyuetian","name":"四月天小说网","version":"1.0.0","type":"novel","defaultFeed":"recommend","indexVersion":"1.0.0","matchesIndex":true}
+{"key":"jjwxc","name":"晋江文学城","version":"1.0.0","type":"novel","defaultFeed":"recommend","indexVersion":"1.0.0","matchesIndex":true}
+{"sources":9,"failures":0}

@@ -1,0 +1,67 @@
+HentaiPark 中文小说仓库 - 第三阶段真实端到端测试原始输出
+测试时间: 2026-12-21 (Asia/Shanghai)
+官方宿主提交: 25b6ab2; Node.js v24.14.1; tools/source-runner/host.mjs
+
+==================== abid ====================
+manifest {"key":"abid","name":"ABid 官能文学","version":"1.0.0","type":"novel","defaultFeed":"all"}
+feed all {"items":91,"hasNext":false,"first":{"id":"公开课","title":"公开课","subtitle":"佚名","authors":["佚名"],"category":"官能情爱","tags":["中短篇","情感"],"uploaded":"","cover":"","language":"zh","mediaKind":"novel"}}
+categories [{"value":"","label":"全部"},{"value":"官能情爱","label":"官能情爱"},{"value":"都市爱情","label":"都市爱情"},{"value":"现言","label":"现言"},{"value":"奇幻爱情","label":"奇幻爱情"},{"value":"古言情爱","label":"古言情爱"},{"value":"现代都市","label":"现代都市"},{"value":"现代都市情感","label":"现代都市情感"},{"value":"都市悬疑","label":"都市悬疑"},{"value":"当代情感","label":"当代情感"},{"value":"悬疑暗黑","label":"悬疑暗黑"},{"value":"现代情感","label":"现代情感"},{"value":"民国情感","label":"民国情感"},{"value":"年代","label":"年代"},{"value":"当代乡土","label":"当代乡土"},{"value":"古言","label":"古言"},{"value":"当代","label":"当代"},{"value":"近未来","label":"近未来"},{"value":"都市情感","label":"都市情感"},{"value":"古言仙侠","label":"古言仙侠"},{"value":"都市隐秘","label":"都市隐秘"},{"value":"和风官能","label":"和风官能"},{"value":"都市夜行","label":"都市夜行"}]
+search 公开课 {"items":1,"hasNext":false,"ids":["公开课"]}
+detail 公开课 {"id":"公开课","title":"公开课","authors":["佚名"],"category":"官能情爱","tags":[{"namespace":"tag","label":"标签","tags":[{"name":"中短篇","keyword":"中短篇"},{"name":"情感","keyword":"情感"}]}],"descriptionLength":183,"chapters":10,"firstChapter":{"id":"1","title":"第1章 第三排"},"lastChapter":{"id":"10","title":"第10章 末班"}}
+chapter 1 {"title":"第1章 第三排","paragraphs":55,"chars":3254,"first":"早上七点四十，消息来了。"}
+missing detail NOT_FOUND NOT_FOUND: 内容不存在或已被删除
+
+==================== yzw ====================
+manifest {"key":"yzw","name":"御宅屋","version":"1.0.0","defaultFeed":"top"}
+feed top {"items":10,"hasNext":false,"first":{"id":"118067","title":"哺乳全班男生（出轨）nph","subtitle":"","authors":[],"category":"","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel"}}
+categories [{"value":"9","label":"耽美"},{"value":"3","label":"言情"},{"value":"13","label":"腹黑"},{"value":"11","label":"高辣"},{"value":"17","label":"百合"},{"value":"15","label":"高干"},{"value":"14","label":"种田"},{"value":"16","label":"其他"}]
+feed category 11 {"items":20,"hasNext":true,"first":{"id":"114974","title":"酸柑","subtitle":"姜茶老豆","authors":["姜茶老豆"],"category":"高辣","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel"}}
+search 总裁 {"items":100,"hasNext":true,"first3":[{"id":"225149","title":"协议结婚后总裁他想假戏真做","subtitle":"云落闲庭","authors":["云落闲庭"],"category":"都市","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel"},{"id":"225063","title":"我的哑巴总裁妻子（双A）","subtitle":"蛋蛋","authors":["蛋蛋"],"category":"都市","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel"},{"id":"225002","title":"救命！我的厌女症总裁不仅碰瓷还装秒(调教高H 1v1)","subtitle":"连山会","authors":["连山会"],"category":"都市","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel"}]}
+detail 114974 {"title":"酸柑","authors":["姜茶老豆"],"category":"高辣文","descriptionLength":99,"chapters":74,"first":{"id":"33524614","title":"第一章"},"last":{"id":"64591712","title":"第七十三章"}}
+chapter 33524614 {"title":"第一章","paragraphs":36,"chars":2030,"first":"胡桉感觉自己又被骗了。"}
+bad detail NOT_FOUND NOT_FOUND: 作品编号无效
+missing chapter NOT_FOUND NOT_FOUND: 章节不存在
+
+==================== lulushu18 ====================
+manifest {"key":"lulushu18","name":"露露书","version":"1.0.0","defaultFeed":"shuku"}
+feed shuku {"items":60,"hasNext":true,"first":{"id":"52_52718","title":"偷听心声师尊师姐绷不住加料","subtitle":"清虚宫主","authors":["清虚宫主"],"category":"精品","tags":[],"uploaded":"","cover":"https://m.lulushu18.com/uploads/img/2.jpg","language":"zh","mediaKind":"novel"}}
+feed shuku page 2 {"items":60,"hasNext":true,"first":"41_41618"}
+categories [{"value":"","label":"全部"},{"value":"wanben","label":"完本小说"},{"value":"xuanhuan","label":"玄幻魔法"},{"value":"xiuzhen","label":"武侠修真"},{"value":"lishi","label":"历史穿越"},{"value":"wangyou","label":"游戏竞技"},{"value":"dushi","label":"都市言情"},{"value":"kehuan","label":"科幻小说"},{"value":"nvpin","label":"女频小说"}]
+feed dushi {"items":31,"hasNext":true,"first":"重生之世家子弟"}
+search 总裁 {"items":52,"hasNext":false,"first3":[{"id":"52_52550","title":"美女总裁会不会被自己养子调教成专属RBQ？","subtitle":"","authors":[],"category":"","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel"},{"id":"52_52227","title":"香艳女神总裁","subtitle":"","authors":[],"category":"","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel"},{"id":"52_52136","title":"消失的女总裁","subtitle":"","authors":[],"category":"","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel"}]}
+detail 52_52550 {"title":"美女总裁会不会被自己养子调教成专属RBQ？","authors":["hanluban"],"category":"精品小说","chapters":8,"first":{"id":"0","title":"【美女总裁会不会被自己养子调教成专属RBQ？】（1）"},"last":{"id":"7","title":"【美女总裁会不会被自己养子调教成专属RBQ？】（8）完"},"descriptionLength":61}
+detail 52_52771 {"title":"我和我的道家仙子美母们","chapters":187,"first":{"id":"0","title":"【我和我的道家仙子美母们】（1）"},"last":{"id":"186","title":"【我和我的道家仙子美母们】第三卷（53）"}}
+chapter 52_52550/0 {"title":"【美女总裁会不会被自己养子调教成专属RBQ？】（1）","paragraphs":11,"chars":2031,"first":"林韵这个名字，在近年来蓬勃发展的商业浪潮中，如同一颗骤然升起、光芒万丈的新星，令人无法忽视。年仅二十四岁，她所一手缔造的商业帝国，已然是市值千亿的庞然大物。这般成就，足以让无数在商海中沉浮数十载的老将汗颜。然而，相较于她那令人瞠目的商业才华，她的存在本身，似乎更是造物主精心雕琢的完美艺术品。"}
+bad detail NOT_FOUND NOT_FOUND: 作品编号无效
+missing chapter NOT_FOUND NOT_FOUND: 内容不存在或已被删除
+
+==================== haitangwx ====================
+manifest {"key":"haitangwx","name":"海棠搜书","version":"1.0.0","defaultFeed":"top"}
+feed top {"items":20,"hasNext":false,"first":{"id":"4141","title":"天生尤物【快穿】高H","subtitle":"月亮不睡我不睡","authors":["月亮不睡我不睡"],"category":"","tags":[],"uploaded":"","cover":"https://img.haitangwx.com/image/4/4141/4141s.jpg","language":"zh","mediaKind":"novel","description":"旧坑有时欢（高H NP）请支持哦，这本肉超多～～～关于疑问：我看到很多宝..."}}
+feed full {"items":20,"hasNext":true,"first":{"id":"106998","title":"滚石不生苔","subtitle":"三条蹦","authors":["三条蹦"],"category":"","tags":[],"uploaded":"","cover":"https://img.haitangwx.com/image/106/106998/106998s.jpg","language":"zh","mediaKind":"novel","description":"纯情穷小子（19）x引导型上位者（30） 2001年，佟石在飞往..."}}
+categories [{"value":"1","label":"校园言情"},{"value":"2","label":"都市言情"},{"value":"3","label":"古代言情"},{"value":"4","label":"罗曼史"},{"value":"5","label":"耽美"},{"value":"6","label":"百合"},{"value":"7","label":"同人"},{"value":"8","label":"奇幻玄幻"},{"value":"9","label":"网游竞技"},{"value":"10","label":"科幻异能"},{"value":"11","label":"恐怖灵异"},{"value":"12","label":"惊悚推理"},{"value":"13","label":"武侠仙侠"},{"value":"14","label":"历史军事"},{"value":"15","label":"穿越重生"},{"value":"16","label":"综合其它"}]
+feed category 6 {"items":20,"hasNext":true,"first":{"id":"109899","title":"贤妃失策","subtitle":"只想做一只安静的小本本","authors":["只想做一只安静的小本本"],"category":"百合","tags":[],"uploaded":"","cover":"https://img.haitangwx.com/image/109/109899/109899s.jpg","language":"zh","mediaKind":"novel","description":"贤妃为儿子们盯了半辈子的太子之位，没想到被个软蛋皇子截胡了？传闻中太子有..."}}
+search 总裁 {"items":100,"hasNext":true,"first3":[{"id":"109306","title":"协议结婚后总裁他想假戏真做","subtitle":"云落闲庭","authors":["云落闲庭"],"category":"都市","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel","description":""},{"id":"109208","title":"我的哑巴总裁妻子（双A）","subtitle":"蛋蛋","authors":["蛋蛋"],"category":"都市","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel","description":""},{"id":"109155","title":"救命！我的厌女症总裁不仅碰瓷还装秒(调教高H 1v1)","subtitle":"连山会","authors":["连山会"],"category":"都市","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel","description":""}]}
+detail 83217 {"title":"成为姐姐的专属向导（纯百、哨向、互攻）","authors":["艾沐"],"category":"百合","chapters":31,"first":{"id":"21209020","title":"序、强制疏导"},"last":{"id":"21522102","title":"三十、这一刻，仿佛真正结合成伴侣（H）第一"},"descriptionLength":282}
+detail 106998 {"title":"滚石不生苔","chapters":97,"first":{"id":"27147359","title":"第1章"},"last":{"id":"27147455","title":"第97章"}}
+chapter 83217/21209020 {"title":"序、强制疏导","paragraphs":72,"chars":2644,"first":"2030年，除了特殊人种哨兵向导的异能者集体觉醒，一时之间引发许多乱象。使用异能的犯罪者层出不穷，光凭执法机关已难以应付。","last":"姐姐身边只能有她一个人。"}
+bad detail NOT_FOUND NOT_FOUND: 作品编号无效
+missing chapter NOT_FOUND NOT_FOUND: 章节不存在
+
+==================== siyuetian ====================
+manifest {"key":"siyuetian","name":"四月天小说网","version":"1.0.0","defaultFeed":"recommend"}
+feed recommend {"items":47,"hasNext":false,"first3":[{"id":"3680009","title":"从交不起宗门房租开始当师尊","subtitle":"","authors":[],"category":"","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel"},{"id":"3625274","title":"八零丈夫兼祧两房？我转身嫁军少","subtitle":"","authors":[],"category":"","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel"},{"id":"3610317","title":"媚妾撩人，清冷权臣饿疯了","subtitle":"","authors":[],"category":"","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel"}]}
+search 重生 {"items":10,"hasNext":false,"first3":[{"id":"2751171","title":"重生麻辣小媳妇","subtitle":"","authors":[],"category":"","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel"},{"id":"1286550","title":"重生好媳妇","subtitle":"","authors":[],"category":"","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel"},{"id":"3251781","title":"重生七零：媳妇有点辣","subtitle":"","authors":[],"category":"","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel"}]}
+detail 3668890 {"title":"都重生了，谁还惯着渣男跟小白眼狼","authors":["糖果果啊"],"category":"都市言情","chapters":323,"first":{"id":"50250885","title":"第一章：不甘心，那就重生"},"last":{"id":"50766848","title":"第323章：教训"},"descriptionLength":353,"cover":"https://cdn.static.17k.com/book/189x272/90/88/3668890.jpg-189x272?v=1781488066000"}
+chapter 50250885 {"title":"第一章：不甘心，那就重生","paragraphs":64,"chars":2912,"first":"“跟你说话呢，还愣着干嘛？马上要下雨了，赶紧去把院子里晒的麦子收进屋里来！”"}
+bad detail NOT_FOUND NOT_FOUND: 作品编号无效
+missing chapter NOT_FOUND NOT_FOUND: 章节不存在
+
+==================== jjwxc ====================
+manifest {"key":"jjwxc","name":"晋江文学城","version":"1.0.0","defaultFeed":"recommend"}
+feed recommend {"items":9,"hasNext":false,"first3":[{"id":"489425","title":"[SD同人]南海真夏","subtitle":"","authors":[],"category":"","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel","description":""},{"id":"480821","title":"琼华纪(桂玄)--《□□》同人","subtitle":"","authors":[],"category":"","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel","description":""},{"id":"377661","title":"歧路","subtitle":"","authors":[],"category":"","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel","description":""}]}
+search 重生 {"items":29,"hasNext":true,"first3":[{"id":"2921413","title":"余情可待[重生]","subtitle":"闵然","authors":["闵然"],"category":"","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel","description":""},{"id":"4165597","title":"向导是不是重生的","subtitle":"不间不界","authors":["不间不界"],"category":"","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel","description":""},{"id":"4372230","title":"除我以外，全员重生","subtitle":"昔邀晓","authors":["昔邀晓"],"category":"","tags":[],"uploaded":"","cover":"","language":"zh","mediaKind":"novel","description":""}]}
+detail 2921413 {"title":"余情可待[重生]","authors":["闵然"],"chapters":18,"first":{"id":"1","title":"第 1 章"},"last":{"id":"18","title":"第 18 章"},"descriptionLength":369}
+chapter 1 {"title":"第1章","paragraphs":57,"chars":3316,"first":"万里无云的晴空下、修剪平整的草坪上，身着嫁纱的美丽女人出现在花团锦簇的藤蔓拱门下，在钢琴大师弹奏的浪漫婚礼开场曲中，她牵着身旁男人的手，缓缓步入那仿佛看不到头的圣洁白地毯……"}
+bad detail NOT_FOUND NOT_FOUND: 作品编号无效
+missing chapter NOT_FOUND NOT_FOUND: 章节不存在
